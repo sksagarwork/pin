@@ -1,0 +1,6 @@
+{
+  "name": "Pinterest Random Scheduler",
+  "description": "A Chrome Extension and Interactive Simulator for uploading images and automatically scheduling them at random, human-like intervals for Pinterest posting.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
